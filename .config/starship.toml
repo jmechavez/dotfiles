@@ -1,0 +1,58 @@
+format = """
+[░▒▓](#b87333)\
+[  ](bg:#b87333 fg:#2d2a23)\
+[](bg:#b5451b fg:#b87333)\
+$directory\
+[](fg:#b5451b bg:#4a6fa5)\
+$git_branch\
+$git_status\
+[](fg:#4a6fa5 bg:#5a7a4a)\
+$docker_context\
+$container\
+[](fg:#5a7a4a bg:#e8ddd0)\
+$time\
+[](fg:#e8ddd0)\
+\n$character"""
+
+[directory]
+style = "fg:#f5efe6 bg:#b5451b"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙"
+"Downloads" = ""
+"Pictures" = ""
+"Music" = ""
+"Videos" = ""
+
+[git_branch]
+symbol = ""
+style = "fg:#f5efe6 bg:#4a6fa5"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "fg:#f5efe6 bg:#4a6fa5"
+format = "[$all_status$ahead_behind ]($style)"
+
+[docker_context]
+symbol = ""
+style = "fg:#f5efe6 bg:#5a7a4a"
+format = "[ $symbol $context ]($style)"
+only_with_files = true
+
+[container]
+style = "fg:#f5efe6 bg:#5a7a4a"
+format = "[ $symbol $name ]($style)"
+
+[time]
+disabled = false
+time_format = "%I:%M %p"
+style = "fg:#2d2a23 bg:#e8ddd0"
+format = "[ 󱑍 $time ]($style)"
+
+[character]
+success_symbol = "[❯](bold #b5451b)"
+error_symbol = "[❯](bold #b5451b)"
+vimcmd_symbol = "[❮](bold #5a7a4a)"

@@ -1,0 +1,56 @@
+# =========================
+# Swaylock - Howl Theme
+# =========================
+
+# Wallpaper
+image=/home/jmech/.config/sway/backgrounds/wallhaven-4owxrl.png
+scaling=fill
+
+# Indicator
+indicator-radius=100
+indicator-thickness=7
+
+# Ring colors
+ring-color=b87333
+ring-ver-color=4a6fa5
+ring-wrong-color=b5451b
+ring-clear-color=5a7a4a
+
+# Highlight colors
+key-hl-color=b5451b
+bs-hl-color=b87333
+
+# Inside colors
+inside-color=f5efe600
+inside-ver-color=f5efe620
+inside-wrong-color=b5451b20
+inside-clear-color=5a7a4a20
+
+# Line colors
+line-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+line-clear-color=00000000
+
+# Text colors
+text-color=2d2a23
+text-ver-color=f5efe6
+text-wrong-color=f5efe6
+text-clear-color=f5efe6
+
+# Separator
+separator-color=00000000
+
+# Font
+font=JetBrainsMono Nerd Font
+font-size=16
+
+# Clock
+clock
+timestr=%I:%M %p
+datestr=%A, %B %d
+
+# Behavior
+daemonize
+show-failed-attempts
+ignore-empty-password

@@ -1,0 +1,63 @@
+[global]
+    # Display
+    monitor = 0
+    follow = mouse
+    origin = top-right
+    offset = 20x40
+    scale = 0
+    notification_limit = 5
+
+    # Layout
+    width = 320
+    height = 100
+    padding = 12
+    horizontal_padding = 16
+    text_icon_padding = 10
+    border_size = 2
+    corner_radius = 12
+    gap_size = 6
+
+    # Font
+    font = JetBrainsMono Nerd Font 12
+
+    # Timing
+    timeout = 5
+
+    # Icons
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    # Colors
+    background = "#f5efe6"
+    foreground = "#2d2a23"
+    frame_color = "#b87333"
+    separator_color = "#c9bfb0"
+
+    # Misc
+    sort = yes
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    word_wrap = yes
+    stack_duplicates = true
+    show_count = true
+
+[urgency_low]
+    background = "#f5efe6"
+    foreground = "#2d2a23"
+    frame_color = "#c9bfb0"
+    timeout = 3
+
+[urgency_normal]
+    background = "#f5efe6"
+    foreground = "#2d2a23"
+    frame_color = "#b87333"
+    timeout = 5
+
+[urgency_critical]
+    background = "#b5451b"
+    foreground = "#f5efe6"
+    frame_color = "#b5451b"
+    timeout = 0

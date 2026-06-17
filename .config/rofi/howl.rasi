@@ -1,0 +1,102 @@
+* {
+    bg:         #f5efe6;
+    bg-alt:     #e8ddd0;
+    fg:         #2d2a23;
+    fg-soft:    #a89880;
+    accent:     #b5451b;
+    copper:     #b87333;
+    blue:       #4a6fa5;
+    border:     #c9bfb0;
+
+    background-color:   transparent;
+    text-color:         @fg;
+}
+
+window {
+    background-color:   @bg;
+    border:             2px solid;
+    border-color:       @copper;
+    border-radius:      12px;
+    width:              600px;
+    padding:            0;
+}
+
+mainbox {
+    background-color:   transparent;
+    children:           [ inputbar, listview ];
+    padding:            12px;
+    spacing:            8px;
+}
+
+inputbar {
+    background-color:   @bg-alt;
+    border-radius:      8px;
+    padding:            10px 14px;
+    spacing:            8px;
+    children:           [ prompt, entry ];
+}
+
+prompt {
+    background-color:   transparent;
+    text-color:         @accent;
+    font:               "JetBrainsMono Nerd Font Bold 12";
+}
+
+entry {
+    background-color:   transparent;
+    text-color:         @fg;
+    placeholder:        "Search...";
+    placeholder-color:  @fg-soft;
+}
+
+listview {
+    background-color:   transparent;
+    columns:            1;
+    lines:              8;
+    scrollbar:          false;
+    spacing:            4px;
+}
+
+element {
+    background-color:   transparent;
+    border-radius:      6px;
+    padding:            8px 10px;
+    spacing:            10px;
+    children:           [ element-icon, element-text ];
+}
+
+element selected {
+    background-color:   @bg-alt;
+    text-color:         @accent;
+}
+
+element-icon {
+    background-color:   transparent;
+    size:               24px;
+}
+
+element-text {
+    background-color:   transparent;
+    text-color:         inherit;
+    vertical-align:     0.5;
+}
+
+element normal.normal {
+    background-color:   transparent;
+    text-color:         @fg;
+}
+
+element normal.urgent {
+    background-color:   transparent;
+    text-color:         @accent;
+}
+
+element alternate.normal {
+    background-color:   transparent;
+    text-color:         @fg;
+}
+
+element selected.normal {
+    background-color:   @bg-alt;
+    text-color:         @accent;
+}

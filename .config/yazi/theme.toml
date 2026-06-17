@@ -1,0 +1,84 @@
+[manager]
+cwd = { fg = "#b87333" }
+
+hovered         = { fg = "#2d2a23", bg = "#e8ddd0", bold = true }
+preview_hovered = { underline = true }
+
+find_keyword  = { fg = "#b5451b", bold = true }
+find_position = { fg = "#b87333", italic = true }
+
+marker_copied  = { fg = "#5a7a4a", bg = "#5a7a4a" }
+marker_cut     = { fg = "#b5451b", bg = "#b5451b" }
+marker_marked  = { fg = "#4a6fa5", bg = "#4a6fa5" }
+marker_selected = { fg = "#b87333", bg = "#b87333" }
+
+tab_active   = { fg = "#2d2a23", bg = "#e8ddd0", bold = true }
+tab_inactive = { fg = "#a89880", bg = "#f5efe6" }
+
+count_copied   = { fg = "#f5efe6", bg = "#5a7a4a" }
+count_cut      = { fg = "#f5efe6", bg = "#b5451b" }
+count_selected = { fg = "#f5efe6", bg = "#b87333" }
+
+border_symbol = "│"
+border_style  = { fg = "#c9bfb0" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#c9bfb0", bg = "#f5efe6" }
+
+mode_normal = { fg = "#f5efe6", bg = "#b5451b", bold = true }
+mode_select = { fg = "#f5efe6", bg = "#5a7a4a", bold = true }
+mode_unset  = { fg = "#f5efe6", bg = "#b87333", bold = true }
+
+progress_label  = { fg = "#2d2a23", bold = true }
+progress_normal = { fg = "#4a6fa5", bg = "#f5efe6" }
+progress_error  = { fg = "#b5451b", bg = "#f5efe6" }
+
+permissions_t = { fg = "#5a7a4a" }
+permissions_r = { fg = "#b87333" }
+permissions_w = { fg = "#b5451b" }
+permissions_x = { fg = "#4a8a8a" }
+permissions_s = { fg = "#a89880" }
+
+[input]
+border   = { fg = "#b5451b" }
+title    = { fg = "#b87333" }
+value    = { fg = "#2d2a23" }
+selected = { bg = "#e8ddd0" }
+
+[completion]
+border   = { fg = "#c9bfb0" }
+active   = { bg = "#e8ddd0" }
+inactive = { fg = "#a89880" }
+
+[tasks]
+border  = { fg = "#c9bfb0" }
+title   = { fg = "#b87333" }
+hovered = { underline = true }
+
+[which]
+mask            = { bg = "#f5efe6" }
+cand            = { fg = "#b87333" }
+rest            = { fg = "#a89880" }
+desc            = { fg = "#4a6fa5" }
+separator       = "  "
+separator_style = { fg = "#c9bfb0" }
+
+[notify]
+title_info  = { fg = "#5a7a4a" }
+title_warn  = { fg = "#b87333" }
+title_error = { fg = "#b5451b" }
+
+[filetype]
+rules = [
+  { mime = "image/*",                fg = "#8b5e6e" },
+  { mime = "video/*",                fg = "#b87333" },
+  { mime = "audio/*",                fg = "#4a8a8a" },
+  { mime = "application/zip",        fg = "#b5451b" },
+  { mime = "application/x-tar",      fg = "#b5451b" },
+  { mime = "application/gzip",       fg = "#b5451b" },
+  { mime = "text/*",                 fg = "#5a7a4a" },
+  { mime = "application/json",       fg = "#b87333" },
+  { mime = "application/x-sh",       fg = "#5a7a4a" },
+]
